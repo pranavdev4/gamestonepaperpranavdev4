@@ -1,0 +1,85 @@
+/* Reset default browser styling */
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center; /* Center all text by default */
+    background-color: rgb(55, 252, 255);
+}
+
+/* Main heading styling */
+h1 {
+    background-color: rgb(0, 0, 0); /* Dark blue background */
+    color: #eeeeee; /* White text */
+    height: 5rem;
+    line-height: 5rem; /* Equal to height for vertical centering */
+}
+
+/* Individual choice container (rock, paper, scissors) */
+.choice {
+    width: 165px;
+    height: 165px;
+    border-radius: 50%; /* Makes it circular */
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+}
+
+/* Hover effect for choices */
+.choice:hover {
+    cursor: pointer; /* Show pointer cursor */
+    background-color: black; /* Highlight on hover */
+}
+
+/* Image inside each choice */
+img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover; /* Ensures image fits nicely without distortion */
+    border-radius: 50%; /* Make image circular */
+}
+
+/* Container holding all choices */
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem; /* Space between items */
+    margin-top: 5rem;
+}
+
+/* Score board section */
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin: 3rem;
+    gap: 5rem; /* Space between user and computer score */
+    color: rgb(0, 0, 0);
+}
+
+/* Score numbers styling */
+#user-score,
+#comp-score {
+    font-size: 4rem; /* Larger font for visibility */
+    
+}
+
+/* Message container (result display) */
+.msg-container {
+    margin-top: 5rem;
+}
+
+/* Game result message */
+#message {
+    background-color: #081b31; /* Default background */
+    color: white;
+    font-size: 2rem;
+    display: inline; /* Keeps it inline but styled like a box */
+    padding: 1rem;
+    border-radius: 1rem; /* Rounded corners */
+}
+
+h2{
+    color: #46ba17;
+}

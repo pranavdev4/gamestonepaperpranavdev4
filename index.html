@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive design for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title (shown in browser tab) -->
+    <title>Rock-Paper-Scissors</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main heading of the game -->
+    <h1>Rock Paper Scissors</h1>
+
+    <!-- Container for all game choices -->
+    <div class="choices">
+
+        <!-- Rock option -->
+        <div class="choice" id="rock">
+            <img src="img/rock (1).png"> <!-- Rock image -->
+        </div>
+
+        <!-- Paper option -->
+        <div class="choice" id="paper">
+            <img src="img/paper (1).png"> <!-- Paper image -->
+        </div>
+
+        <!-- Scissors option -->
+        <div class="choice" id="scissors">
+            <img src="img/scissors (1).png"> <!-- Scissors image -->
+        </div>
+
+    </div>
+
+    <!-- Scoreboard section -->
+    <div class="score-board">
+
+        <!-- User score -->
+        <div class="score">
+            <p id="user-score">0</p> <!-- Dynamic score value -->
+            <p>You</p>
+        </div>
+
+        <!-- Computer score -->
+        <div class="score">
+            <p id="comp-score">0</p> <!-- Dynamic score value -->
+            <p>Comp</p>
+        </div>
+
+    </div>
+
+    <!-- Message display area (game result) -->
+    <div class="msg-container">
+        <p id="message">Winner is...!</p>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
